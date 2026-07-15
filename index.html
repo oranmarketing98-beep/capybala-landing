@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Capybala — קבלה דיגיטלית חכמה בטאפ אחד. פחות נייר, פחות המתנה, יותר קשר עם הלקוחות.">
+  <title>Capybala — הקבלה שלך. בטאפ אחד.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --ink:#45251a;--ink-2:#6e4736;--muted:#80695f;--paper:#fffdf9;--cream:#fff5e8;
+      --sand:#f3dfc5;--caramel:#c98248;--orange:#e7783d;--orange-dark:#c75927;
+      --green:#27745c;--line:rgba(69,37,26,.13);--white:#fff;
+      --shadow:0 0 0 1px rgba(69,37,26,.035),0 8px 24px rgba(69,37,26,.08),0 22px 50px rgba(69,37,26,.08);
+      --radius:26px;--max:1180px;
+    }
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Heebo",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}a{color:inherit;text-decoration:none}button,input{font:inherit}img{max-width:100%;display:block}
+    .container{width:min(var(--max),calc(100% - 40px));margin-inline:auto}.skip{position:absolute;top:-60px;right:20px;background:var(--ink);color:#fff;padding:10px 16px;z-index:100}.skip:focus{top:10px}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,253,249,.88);backdrop-filter:blur(18px);border-bottom:1px solid transparent;transition:.25s}header.scrolled{border-color:var(--line);box-shadow:0 8px 30px rgba(69,37,26,.05)}nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:25px;letter-spacing:-1px}.brand-mark{width:38px;height:38px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-size:21px}.nav-links{display:flex;align-items:center;gap:28px;font-weight:600;font-size:15px}.nav-links a:hover{color:var(--orange-dark)}
+    .btn{min-height:48px;padding:0 22px;border:0;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible{outline:3px solid rgba(231,120,61,.35);outline-offset:3px}.btn-primary{background:var(--orange);color:#fff;box-shadow:0 10px 24px rgba(231,120,61,.26)}.btn-primary:hover{background:var(--orange-dark)}.btn-secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+    .hero{padding:72px 0 78px;overflow:hidden;position:relative}.hero:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:var(--cream);left:-180px;top:-160px;z-index:-1}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:70px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px;font-weight:700;color:var(--ink-2)}.eyebrow-dot{width:8px;height:8px;background:var(--green);border-radius:50%}.hero h1{font-size:clamp(48px,7vw,84px);line-height:.98;letter-spacing:-4px;margin:22px 0}.hero h1 span{color:var(--orange)}.hero-copy{font-size:20px;color:var(--ink-2);max-width:620px;margin:0 0 30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.micro-proof{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;color:var(--muted);font-size:14px;font-weight:600}.micro-proof span:before{content:"✓";color:var(--green);margin-left:7px}
+    .visual{position:relative;min-height:540px;display:grid;place-items:center}.logo-card{width:min(100%,540px);background:#fff;border-radius:38px;padding:28px;box-shadow:var(--shadow);transform:rotate(-1.8deg);position:relative}.logo-card img{border-radius:24px}.tap-chip{position:absolute;left:-12px;bottom:54px;background:var(--ink);color:#fff;border-radius:18px;padding:14px 18px;box-shadow:var(--shadow);font-weight:700;transform:rotate(3deg)}.receipt-float{position:absolute;right:-12px;top:38px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);font-size:14px;transform:rotate(4deg)}.receipt-float b{display:block;color:var(--green);font-size:16px}
+    .strip{border-block:1px solid var(--line);background:#fff}.strip-inner{display:grid;grid-template-columns:repeat(4,1fr)}.strip-item{padding:22px;text-align:center;border-left:1px solid var(--line);font-weight:700}.strip-item:last-child{border-left:0}.strip-item small{display:block;color:var(--muted);font-weight:500}
+    section{padding:100px 0}.section-head{max-width:750px;margin-bottom:48px}.kicker{font-size:14px;font-weight:800;color:var(--orange-dark);letter-spacing:.04em}.section-head h2{font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-2px;margin:10px 0 14px}.section-head p{font-size:18px;color:var(--muted);margin:0}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:30px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;position:relative;overflow:hidden}.step-num{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:var(--orange-dark);font-weight:800}.step h3{font-size:23px;margin:22px 0 7px}.step p{color:var(--muted);margin:0}.step:last-child{background:var(--ink);color:#fff}.step:last-child p{color:#dbcac2}.step:last-child .step-num{background:var(--orange);color:#fff}
+    .features{background:var(--cream)}.feature-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;min-height:235px;display:flex;flex-direction:column;justify-content:space-between}.feature:nth-child(1),.feature:nth-child(2){grid-column:span 6}.feature:nth-child(n+3){grid-column:span 4}.feature-icon{width:48px;height:48px;border-radius:15px;background:var(--sand);display:grid;place-items:center;color:var(--ink);font-size:23px}.feature h3{font-size:22px;margin:28px 0 5px}.feature p{color:var(--muted);margin:0}.feature.highlight{background:var(--orange);color:#fff}.feature.highlight p{color:#fff2ea}.feature.highlight .feature-icon{background:rgba(255,255,255,.2);color:#fff}
+    .marketing-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.phone{width:330px;margin:auto;background:var(--ink);border:10px solid var(--ink);border-radius:42px;box-shadow:var(--shadow);overflow:hidden}.phone-top{height:28px;background:var(--ink)}.phone-screen{background:#fff;border-radius:31px;padding:22px}.success{width:50px;height:50px;border-radius:50%;background:#e6f4ed;color:var(--green);display:grid;place-items:center;font-size:25px;margin:0 auto}.receipt-title{text-align:center;margin:10px 0 18px}.receipt-line{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13px}.receipt-total{display:flex;justify-content:space-between;font-weight:800;padding:16px 0}.phone-cta{display:block;text-align:center;padding:12px;border-radius:13px;background:var(--orange);color:#fff;font-weight:700;margin-top:10px}.phone-link{display:block;text-align:center;padding:10px;color:var(--ink-2);font-weight:600;font-size:13px}.value-list{display:grid;gap:13px;margin-top:28px}.value{display:flex;gap:15px;align-items:flex-start;padding:17px;border-radius:18px;border:1px solid var(--line);background:#fff}.value b{display:block}.value span{color:var(--muted);font-size:14px}.value-icon{flex:0 0 38px;height:38px;border-radius:12px;background:var(--cream);display:grid;place-items:center}
+    .business{background:var(--ink);color:#fff}.business .section-head p{color:#d9c8c0}.business-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.business-card{border:1px solid rgba(255,255,255,.13);border-radius:var(--radius);padding:32px;background:rgba(255,255,255,.055)}.business-card h3{font-size:24px;margin:10px 0}.business-card p{color:#d9c8c0;margin:0}.business-card strong{font-size:42px;color:#ffb98f;display:block;line-height:1.2}.business-card small{color:#bca79d}.business-note{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:24px}.business-note strong{font-size:23px;color:#fff}
+    .faq{max-width:850px}.faq-item{border-bottom:1px solid var(--line)}.faq-btn{width:100%;padding:22px 0;background:none;border:0;color:var(--ink);display:flex;justify-content:space-between;text-align:right;font-weight:700;font-size:18px;cursor:pointer}.faq-btn span:last-child{transition:.2s}.faq-btn[aria-expanded=true] span:last-child{transform:rotate(45deg)}.faq-answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}.faq-answer>div{overflow:hidden;color:var(--muted)}.faq-answer p{margin:0 0 22px}.faq-btn[aria-expanded=true]+.faq-answer{grid-template-rows:1fr}
+    .cta{padding-top:40px}.cta-box{background:var(--cream);border:1px solid var(--line);border-radius:38px;padding:64px;text-align:center;position:relative;overflow:hidden}.cta-box h2{font-size:clamp(36px,5vw,60px);line-height:1.05;letter-spacing:-2px;margin:0 0 12px}.cta-box p{color:var(--muted);font-size:18px;margin:0 auto 28px}.lead-form{display:flex;max-width:540px;margin:auto;gap:10px}.lead-form input{flex:1;min-width:0;border:1px solid var(--line);border-radius:14px;padding:0 18px;background:#fff;min-height:52px}.form-status{min-height:26px;margin-top:12px;color:var(--green);font-weight:700}
+    footer{padding:48px 0 32px}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid var(--line);padding-top:28px;color:var(--muted);font-size:14px}.footer-links{display:flex;gap:22px}
+    .mobile-toggle{display:none;background:#fff;border:1px solid var(--line);width:44px;height:44px;border-radius:12px}
+    @media(max-width:900px){.nav-links{display:none}.mobile-toggle{display:block}.hero{padding-top:42px}.hero-grid,.marketing-grid{grid-template-columns:1fr}.hero-grid{gap:30px}.hero-content{text-align:center}.hero-copy{margin-inline:auto}.hero-actions,.micro-proof{justify-content:center}.visual{min-height:auto}.logo-card{max-width:520px}.strip-inner{grid-template-columns:1fr 1fr}.strip-item:nth-child(2){border-left:0}.strip-item:nth-child(-n+2){border-bottom:1px solid var(--line)}.steps{grid-template-columns:1fr}.feature:nth-child(n){grid-column:span 6}.business-note{flex-direction:column;align-items:flex-start}}
+    @media(max-width:600px){.container{width:min(100% - 28px,var(--max))}nav{height:68px}.brand{font-size:22px}.hero h1{letter-spacing:-2.5px}.hero-copy{font-size:17px}.visual{padding:10px 10px 30px}.receipt-float{right:-2px;top:10px}.tap-chip{left:-3px;bottom:14px}.strip-inner{grid-template-columns:1fr}.strip-item{border-left:0!important;border-bottom:1px solid var(--line)}section{padding:72px 0}.feature-grid{display:block}.feature{margin-bottom:14px;min-height:210px}.business-grid{grid-template-columns:1fr}.business-note{grid-column:auto}.cta-box{padding:42px 20px}.lead-form{flex-direction:column}.footer-row{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">דלג לתוכן</a>
+<header id="header"><nav class="container" aria-label="ניווט ראשי">
+  <a class="brand" href="#top" aria-label="Capybala דף הבית"><span class="brand-mark">◡</span> Capybala</a>
+  <div class="nav-links"><a href="#how">איך זה עובד</a><a href="#features">פיצ׳רים</a><a href="#business">לעסקים</a><a href="#faq">שאלות</a></div>
+  <a class="btn btn-primary" href="#join">הצטרפו לפיילוט</a>
+</nav></header>
+<main id="main">
+<section class="hero" id="top"><div class="container hero-grid">
+  <div class="hero-content">
+    <span class="eyebrow"><span class="eyebrow-dot"></span> קבלה דיגיטלית, בלי אפליקציה</span>
+    <h1>הקבלה שלך.<br><span>בטאפ אחד.</span></h1>
+    <p class="hero-copy">Capybala מחליפה את גלילי הנייר בקבלה דיגיטלית מהירה — וממירה כל סוף קנייה להזדמנות לדירוג, שימור ורכישה חוזרת.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#join">אני רוצה פיילוט</a><a class="btn btn-secondary" href="#how">לראות איך זה עובד</a></div>
+    <div class="micro-proof"><span>ללא הורדת אפליקציה</span><span>NFC + גיבוי QR</span><span>מתאים לכל סמארטפון</span></div>
+  </div>
+  <div class="visual" aria-label="לוגו Capybala והמחשת קבלה דיגיטלית">
+    <div class="logo-card"><img src="assets/capybala-logo.png" alt="קפיברה חייכנית מחזיקה קבלות — הלוגו של Capybala"></div>
+    <div class="receipt-float"><b>הקבלה מוכנה ✓</b>עסקה #1842 · עכשיו</div>
+    <div class="tap-chip">⌁ הצמידו כאן</div>
+  </div>
+</div></section>
+<div class="strip"><div class="container strip-inner">
+  <div class="strip-item">פחות נייר<small>חיסכון בגלילים ובפסולת</small></div><div class="strip-item">פחות המתנה<small>הקבלה נפתחת בשנייה</small></div><div class="strip-item">יותר לקוחות חוזרים<small>קופון ומועדון לקוחות</small></div><div class="strip-item">יותר דירוגים<small>CTA ישיר ל-Google</small></div>
+</div></div>
+<section id="how"><div class="container"><div class="section-head"><div class="kicker">פשוט כמו תשלום ללא מגע</div><h2>שלושה צעדים. אפס נייר.</h2><p>בלי כתובת אימייל, בלי מספר טלפון ובלי להוריד אפליקציה.</p></div>
+  <div class="steps"><article class="step"><div class="step-num">1</div><h3>העסקה מסתיימת</h3><p>מערכת הקופה מעבירה את נתוני הקבלה באופן מאובטח ל-Capybala.</p></article><article class="step"><div class="step-num">2</div><h3>מצמידים את הטלפון</h3><p>הלקוח מבצע Tap על משטח ה-NFC הממותג ליד הקופה. QR זמין כגיבוי.</p></article><article class="step"><div class="step-num">3</div><h3>הקבלה נפתחת</h3><p>קבלה דיגיטלית מיידית, עם פעולות המשך לבחירת הלקוח.</p></article></div>
+</div></section>
+<section class="features" id="features"><div class="container"><div class="section-head"><div class="kicker">כל הפיצ׳רים במקום אחד</div><h2>יותר מקבלה דיגיטלית.</h2><p>שכבת מוצר שלמה שמחברת בין הקופה, הלקוח והשיווק שאחרי העסקה.</p></div>
+  <div class="feature-grid">
+    <article class="feature highlight"><div class="feature-icon">⌁</div><div><h3>קבלה מיידית ב-NFC</h3><p>Tap קצר על Tile ייעודי ופתיחה בדפדפן תוך שנייה — ללא אפליקציה.</p></div></article>
+    <article class="feature"><div class="feature-icon">▤</div><div><h3>קבלה דיגיטלית נגישה</h3><p>תצוגה נקייה בנייד, נוחה לשמירה, שיתוף ואיתור גם אחרי הקנייה.</p></div></article>
+    <article class="feature"><div class="feature-icon">★</div><div><h3>דירוג Google</h3><p>קריאה חכמה לפעולה שמובילה את הלקוח המרוצה ישירות לעמוד הדירוג.</p></div></article>
+    <article class="feature"><div class="feature-icon">♙</div><div><h3>מועדון לקוחות</h3><p>הצטרפות אופציונלית ובהסכמה — בדיוק ברגע שבו חוויית הקנייה הושלמה.</p></div></article>
+    <article class="feature"><div class="feature-icon">%</div><div><h3>קופון לקנייה הבאה</h3><p>הופכים את הקבלה למנוע רכישה חוזרת עם הטבה רלוונטית ומדידה.</p></div></article>
+    <article class="feature"><div class="feature-icon">⌁</div><div><h3>QR כגיבוי</h3><p>גם אם NFC כבוי או לא זמין, הלקוח יכול לסרוק ולקבל את אותה חוויה.</p></div></article>
+    <article class="feature"><div class="feature-icon">↯</div><div><h3>Backend מהיר וסקיילבילי</h3><p>ארכיטקטורת Serverless המתוכננת לאלפי עסקאות, latency נמוך ועלות יעילה.</p></div></article>
+    <article class="feature"><div class="feature-icon">◇</div><div><h3>Tile חכם לכל עמדה</h3><p>מזהה ייחודי לכל קופה, מיתוג בהתאמה לעסק ואפשרות עתידית לחיווי LED.</p></div></article>
+    <article class="feature"><div class="feature-icon">✓</div><div><h3>שיוך מאובטח לעסקה</h3><p>Session קצר-חיים ומוגן נועד לוודא שכל לקוח מקבל רק את הקבלה שלו.</p></div></article>
+  </div>
+</div></section>
+<section><div class="container marketing-grid">
+  <div class="phone" aria-label="הדגמת מסך קבלה בנייד"><div class="phone-top"></div><div class="phone-screen"><div class="success">✓</div><h3 class="receipt-title">הקבלה שלך מוכנה</h3><div class="receipt-line"><span>קפה הפוך</span><span>16.00 ₪</span></div><div class="receipt-line"><span>כריך</span><span>28.00 ₪</span></div><div class="receipt-total"><span>סה״כ</span><span>44.00 ₪</span></div><a class="phone-cta" href="#join">קבלו 10% לקנייה הבאה</a><a class="phone-link" href="#join">נהניתם? דרגו אותנו ב-Google ★</a></div></div>
+  <div><div class="section-head"><div class="kicker">הרגע שאחרי הקנייה</div><h2>הופכים הוצאה תפעולית לערוץ שיווקי.</h2><p>במקום קבלה שנזרקת לפח, העסק מקבל נקודת מגע דיגיטלית עם ערך מדיד.</p></div><div class="value-list"><div class="value"><div class="value-icon">★</div><div><b>בנו מוניטין מקומי</b><span>עודדו דירוג אמיתי בזמן שבו החוויה עדיין טרייה.</span></div></div><div class="value"><div class="value-icon">↻</div><div><b>החזירו את הלקוח</b><span>קופון ממוקד מזמין רכישה נוספת במקום להיפרד בקופה.</span></div></div><div class="value"><div class="value-icon">◎</div><div><b>מדדו את התוצאה</b><span>עקבו אחרי פתיחת הקבלה ופעולות ההמשך — בכפוף להסכמה ולפרטיות.</span></div></div></div></div>
+</div></section>
+<section class="business" id="business"><div class="container"><div class="section-head"><div class="kicker">מודל פשוט לעסקים</div><h2>חומרה חד-פעמית. שירות חודשי לעמדה.</h2><p>תמחור הקונספט הראשוני של Capybala, לפני התאמות לפיילוט ולכמויות.</p></div><div class="business-grid"><div class="business-card"><small>Tile NFC לעמדה</small><strong>199 ₪</strong><h3>רכישה חד-פעמית</h3><p>משטח NFC ממותג עם קישור ייחודי לעמדת הקופה.</p></div><div class="business-card"><small>שירות תוכנה לעמדה</small><strong>129 ₪</strong><h3>לחודש</h3><p>קבלות דיגיטליות, פעולות שיווק, תשתית מאובטחת ועדכונים.</p></div><div class="business-card business-note"><div><strong>מחפשים עסק ראשון לפיילוט</strong><p>נבדוק יחד את ה-flow, האינטגרציה, החיסכון והתגובה של הלקוחות.</p></div><a class="btn btn-primary" href="#join">בואו נדבר</a></div></div></div></section>
+<section id="faq"><div class="container faq"><div class="section-head"><div class="kicker">שאלות נפוצות</div><h2>כל מה שחשוב לדעת.</h2></div>
+  <div class="faq-item"><button class="faq-btn" aria-expanded="false"><span>הלקוח צריך להתקין אפליקציה?</span><span>＋</span></button><div class="faq-answer"><div><p>לא. הקבלה נפתחת ישירות בדפדפן לאחר Tap על ה-NFC, ו-QR משמש כחלופה.</p></div></div></div>
+  <div class="faq-item"><button class="faq-btn" aria-expanded="false"><span>האם זה מחליף לחלוטין את המדפסת?</span><span>＋</span></button><div class="faq-answer"><div><p>זו מטרת המוצר, אך ההחלפה בפועל תלויה בדרישות החוק, מערכת הקופה וצרכי העסק. בפיילוט יוגדר גם fallback להדפסה במידת הצורך.</p></div></div></div>
+  <div class="faq-item"><button class="faq-btn" aria-expanded="false"><span>איך הקבלה הנכונה מגיעה ללקוח הנכון?</span><span>＋</span></button><div class="faq-answer"><div><p>הארכיטקטורה מתוכננת להשתמש ב-session מאובטח וקצר-חיים בין העסקה לעמדה, כדי למנוע חשיפה של קבלה לאדם אחר.</p></div></div></div>
+  <div class="faq-item"><button class="faq-btn" aria-expanded="false"><span>מה קורה אם אין NFC?</span><span>＋</span></button><div class="faq-answer"><div><p>כל Tile יכול לכלול QR שמוביל לאותה חוויית קבלה דיגיטלית.</p></div></div></div>
+  <div class="faq-item"><button class="faq-btn" aria-expanded="false"><span>האם LED כלול במוצר?</span><span>＋</span></button><div class="faq-answer"><div><p>חיווי LED נמצא בשלב מחקר חומרה. ה-MVP יכול להתחיל עם NFC פסיבי וחיווי במסך הקופה, ורק לאחר אימות הצורך לעבור ל-Tile אקטיבי.</p></div></div></div>
+</div></section>
+<section class="cta" id="join"><div class="container"><div class="cta-box"><h2>רוצים להיות הראשונים<br>שנפרדים מהנייר?</h2><p>השאירו פרטים להצטרפות לפיילוט הראשוני של Capybala.</p><form class="lead-form" id="leadForm"><input type="email" required aria-label="כתובת אימייל" placeholder="האימייל שלכם"><button class="btn btn-primary" type="submit">צרפו אותי</button></form><div class="form-status" id="formStatus" role="status" aria-live="polite"></div></div></div></section>
+</main>
+<footer><div class="container footer-row"><a class="brand" href="#top"><span class="brand-mark">◡</span> Capybala</a><div>קבלה דיגיטלית חכמה לעסקים וללקוחות.</div><div class="footer-links"><a href="#features">פיצ׳רים</a><a href="#faq">שאלות</a><a href="#join">פיילוט</a></div></div></footer>
+<script>
+  const header=document.getElementById('header');
+  addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>10),{passive:true});
+  document.querySelectorAll('.faq-btn').forEach(btn=>btn.addEventListener('click',()=>{
+    const open=btn.getAttribute('aria-expanded')==='true';
+    document.querySelectorAll('.faq-btn').forEach(b=>b.setAttribute('aria-expanded','false'));
+    if(!open)btn.setAttribute('aria-expanded','true');
+  }));
+  document.getElementById('leadForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    document.getElementById('formStatus').textContent='מעולה — הפרטים נקלטו בדמו. חיבור למערכת לידים יתווסף בשלב הבא.';
+    e.target.reset();
+  });
+</script>
+</body>
+</html>
