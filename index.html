@@ -4,6 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Capybala — קבלה דיגיטלית חכמה בטאפ אחד. פחות נייר, פחות המתנה, יותר קשר עם הלקוחות.">
+  <meta property="og:title" content="Capybala — הקבלה שלך. בטאפ אחד.">
+  <meta property="og:description" content="קבלה דיגיטלית ב-NFC: בלי נייר, בלי אפליקציה, בלי המתנה.">
+  <meta property="og:image" content="assets/og-banner.png">
+  <meta property="og:type" content="website">
   <title>Capybala — הקבלה שלך. בטאפ אחד.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +22,7 @@
     }
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Heebo",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}a{color:inherit;text-decoration:none}button,input{font:inherit}img{max-width:100%;display:block}
     .container{width:min(var(--max),calc(100% - 40px));margin-inline:auto}.skip{position:absolute;top:-60px;right:20px;background:var(--ink);color:#fff;padding:10px 16px;z-index:100}.skip:focus{top:10px}
-    header{position:sticky;top:0;z-index:20;background:rgba(255,253,249,.88);backdrop-filter:blur(18px);border-bottom:1px solid transparent;transition:.25s}header.scrolled{border-color:var(--line);box-shadow:0 8px 30px rgba(69,37,26,.05)}nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:25px;letter-spacing:-1px}.brand-mark{width:38px;height:38px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-size:21px}.nav-links{display:flex;align-items:center;gap:28px;font-weight:600;font-size:15px}.nav-links a:hover{color:var(--orange-dark)}
+    header{position:relative;z-index:20;background:rgba(255,253,249,.88);border-bottom:1px solid transparent;transition:.25s}header.scrolled{border-color:var(--line);box-shadow:0 8px 30px rgba(69,37,26,.05)}nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:25px;letter-spacing:-1px}.brand-mark{width:40px;height:40px;border-radius:50%;background:var(--sand);overflow:hidden;flex:0 0 40px}.brand-mark img{width:100%;height:100%;object-fit:cover;display:block}.nav-links{display:flex;align-items:center;gap:28px;font-weight:600;font-size:15px}.nav-links a:hover{color:var(--orange-dark)}
     .btn{min-height:48px;padding:0 22px;border:0;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible{outline:3px solid rgba(231,120,61,.35);outline-offset:3px}.btn-primary{background:var(--orange);color:#fff;box-shadow:0 10px 24px rgba(231,120,61,.26)}.btn-primary:hover{background:var(--orange-dark)}.btn-secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
     .hero{padding:72px 0 78px;overflow:hidden;position:relative}.hero:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:var(--cream);left:-180px;top:-160px;z-index:-1}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:70px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px;font-weight:700;color:var(--ink-2)}.eyebrow-dot{width:8px;height:8px;background:var(--green);border-radius:50%}.hero h1{font-size:clamp(48px,7vw,84px);line-height:.98;letter-spacing:-4px;margin:22px 0}.hero h1 span{color:var(--orange)}.hero-copy{font-size:20px;color:var(--ink-2);max-width:620px;margin:0 0 30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.micro-proof{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;color:var(--muted);font-size:14px;font-weight:600}.micro-proof span:before{content:"✓";color:var(--green);margin-left:7px}
     .visual{position:relative;min-height:540px;display:grid;place-items:center}.logo-card{width:min(100%,540px);background:#fff;border-radius:38px;padding:28px;box-shadow:var(--shadow);transform:rotate(-1.8deg);position:relative}.logo-card img{border-radius:24px}.tap-chip{position:absolute;left:-12px;bottom:54px;background:var(--ink);color:#fff;border-radius:18px;padding:14px 18px;box-shadow:var(--shadow);font-weight:700;transform:rotate(3deg)}.receipt-float{position:absolute;right:-12px;top:38px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);font-size:14px;transform:rotate(4deg)}.receipt-float b{display:block;color:var(--green);font-size:16px}
@@ -27,7 +31,7 @@
     .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:30px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;position:relative;overflow:hidden}.step-num{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:var(--orange-dark);font-weight:800}.step h3{font-size:23px;margin:22px 0 7px}.step p{color:var(--muted);margin:0}.step:last-child{background:var(--ink);color:#fff}.step:last-child p{color:#dbcac2}.step:last-child .step-num{background:var(--orange);color:#fff}
     .features{background:var(--cream)}.feature-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;min-height:235px;display:flex;flex-direction:column;justify-content:space-between}.feature:nth-child(1),.feature:nth-child(2){grid-column:span 6}.feature:nth-child(n+3){grid-column:span 4}.feature-icon{width:48px;height:48px;border-radius:15px;background:var(--sand);display:grid;place-items:center;color:var(--ink);font-size:23px}.feature h3{font-size:22px;margin:28px 0 5px}.feature p{color:var(--muted);margin:0}.feature.highlight{background:var(--orange);color:#fff}.feature.highlight p{color:#fff2ea}.feature.highlight .feature-icon{background:rgba(255,255,255,.2);color:#fff}
     .marketing-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.phone{width:330px;margin:auto;background:var(--ink);border:10px solid var(--ink);border-radius:42px;box-shadow:var(--shadow);overflow:hidden}.phone-top{height:28px;background:var(--ink)}.phone-screen{background:#fff;border-radius:31px;padding:22px}.success{width:50px;height:50px;border-radius:50%;background:#e6f4ed;color:var(--green);display:grid;place-items:center;font-size:25px;margin:0 auto}.receipt-title{text-align:center;margin:10px 0 18px}.receipt-line{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13px}.receipt-total{display:flex;justify-content:space-between;font-weight:800;padding:16px 0}.phone-cta{display:block;text-align:center;padding:12px;border-radius:13px;background:var(--orange);color:#fff;font-weight:700;margin-top:10px}.phone-link{display:block;text-align:center;padding:10px;color:var(--ink-2);font-weight:600;font-size:13px}.value-list{display:grid;gap:13px;margin-top:28px}.value{display:flex;gap:15px;align-items:flex-start;padding:17px;border-radius:18px;border:1px solid var(--line);background:#fff}.value b{display:block}.value span{color:var(--muted);font-size:14px}.value-icon{flex:0 0 38px;height:38px;border-radius:12px;background:var(--cream);display:grid;place-items:center}
-    .business{background:var(--ink);color:#fff}.business .section-head p{color:#d9c8c0}.business-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.business-card{border:1px solid rgba(255,255,255,.13);border-radius:var(--radius);padding:32px;background:rgba(255,255,255,.055)}.business-card h3{font-size:24px;margin:10px 0}.business-card p{color:#d9c8c0;margin:0}.business-card strong{font-size:42px;color:#ffb98f;display:block;line-height:1.2}.business-card small{color:#bca79d}.business-note{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:24px}.business-note strong{font-size:23px;color:#fff}
+    .business{background:var(--ink);color:#fff}.business .section-head p{color:#d9c8c0}.business-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.business-card{border:1px solid rgba(255,255,255,.13);border-radius:var(--radius);padding:32px;background:rgba(255,255,255,.055)}.business-card h3{font-size:24px;margin:10px 0}.business-card p{color:#d9c8c0;margin:0}.business-card strong{font-size:42px;color:#ffb98f;display:block;line-height:1.2}.business-card small{color:#bca79d}.business-note{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:24px}.business-note strong{font-size:23px;color:#fff}
     .faq{max-width:850px}.faq-item{border-bottom:1px solid var(--line)}.faq-btn{width:100%;padding:22px 0;background:none;border:0;color:var(--ink);display:flex;justify-content:space-between;text-align:right;font-weight:700;font-size:18px;cursor:pointer}.faq-btn span:last-child{transition:.2s}.faq-btn[aria-expanded=true] span:last-child{transform:rotate(45deg)}.faq-answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}.faq-answer>div{overflow:hidden;color:var(--muted)}.faq-answer p{margin:0 0 22px}.faq-btn[aria-expanded=true]+.faq-answer{grid-template-rows:1fr}
     .cta{padding-top:40px}.cta-box{background:var(--cream);border:1px solid var(--line);border-radius:38px;padding:64px;text-align:center;position:relative;overflow:hidden}.cta-box h2{font-size:clamp(36px,5vw,60px);line-height:1.05;letter-spacing:-2px;margin:0 0 12px}.cta-box p{color:var(--muted);font-size:18px;margin:0 auto 28px}.lead-form{display:flex;max-width:540px;margin:auto;gap:10px}.lead-form input{flex:1;min-width:0;border:1px solid var(--line);border-radius:14px;padding:0 18px;background:#fff;min-height:52px}.form-status{min-height:26px;margin-top:12px;color:var(--green);font-weight:700}
     footer{padding:48px 0 32px}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid var(--line);padding-top:28px;color:var(--muted);font-size:14px}.footer-links{display:flex;gap:22px}
@@ -35,14 +39,182 @@
     @media(max-width:900px){.nav-links{display:none}.mobile-toggle{display:block}.hero{padding-top:42px}.hero-grid,.marketing-grid{grid-template-columns:1fr}.hero-grid{gap:30px}.hero-content{text-align:center}.hero-copy{margin-inline:auto}.hero-actions,.micro-proof{justify-content:center}.visual{min-height:auto}.logo-card{max-width:520px}.strip-inner{grid-template-columns:1fr 1fr}.strip-item:nth-child(2){border-left:0}.strip-item:nth-child(-n+2){border-bottom:1px solid var(--line)}.steps{grid-template-columns:1fr}.feature:nth-child(n){grid-column:span 6}.business-note{flex-direction:column;align-items:flex-start}}
     @media(max-width:600px){.container{width:min(100% - 28px,var(--max))}nav{height:68px}.brand{font-size:22px}.hero h1{letter-spacing:-2.5px}.hero-copy{font-size:17px}.visual{padding:10px 10px 30px}.receipt-float{right:-2px;top:10px}.tap-chip{left:-3px;bottom:14px}.strip-inner{grid-template-columns:1fr}.strip-item{border-left:0!important;border-bottom:1px solid var(--line)}section{padding:72px 0}.feature-grid{display:block}.feature{margin-bottom:14px;min-height:210px}.business-grid{grid-template-columns:1fr}.business-note{grid-column:auto}.cta-box{padding:42px 20px}.lead-form{flex-direction:column}.footer-row{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+    /* ---- Journey: scroll-scrubbed film ---- */
+    .journey{position:relative;background:#140b07;padding:0;margin:0}
+    .journey-track{height:920vh}
+    .journey-stage{position:sticky;top:0;height:100vh;overflow:hidden}
+    .journey canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+    .journey-scrim{position:absolute;inset:0;z-index:2;pointer-events:none;
+      background:radial-gradient(ellipse 80% 70% at 50% 50%,rgba(15,8,5,.62) 0%,rgba(15,8,5,.42) 45%,rgba(15,8,5,.18) 100%)}
+    .journey-hint{position:absolute;top:26px;inset-inline:0;text-align:center;color:rgba(255,255,255,.78);font-size:14px;font-weight:600;letter-spacing:.03em;z-index:3}
+    .journey-caption{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      text-align:center;color:#fff;padding:0 6vw;opacity:0;transition:opacity .5s ease;z-index:3;pointer-events:none}
+    .journey-caption.on{opacity:1;pointer-events:auto}
+    .jc-inner{transform:translateY(30px) scale(.98);transition:transform .7s cubic-bezier(.2,.75,.2,1)}
+    .journey-caption.on .jc-inner{transform:none}
+    .journey-caption .k{color:#FFC79E;font-weight:800;font-size:clamp(18px,2.4vw,30px);letter-spacing:.03em;margin-bottom:16px}
+    .journey-caption h3{font-size:clamp(46px,8.5vw,108px);font-weight:900;line-height:1;letter-spacing:-2.5px;text-shadow:0 6px 50px rgba(0,0,0,.6)}
+    .journey-caption p{color:#F3E7DF;font-weight:600;font-size:clamp(20px,2.7vw,34px);line-height:1.35;max-width:820px;margin:24px auto 0;text-shadow:0 3px 26px rgba(0,0,0,.65)}
+    .journey-caption .btn{margin-top:30px;font-size:20px;min-height:56px;padding:0 32px}
+    .journey-dots{position:absolute;top:50%;transform:translateY(-50%);inset-inline-start:18px;display:flex;flex-direction:column;gap:10px;z-index:3}
+    .journey-dots span{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.32);transition:.3s}
+    .journey-dots span.on{background:var(--orange);transform:scale(1.35)}
+    @media(prefers-reduced-motion:reduce){.journey-track{height:auto}.journey-stage{position:relative;height:70vh}}
+    /* ---- Bento features (dark) ---- */
+    .bento-sec{background:#160d08;color:#fff;padding:100px 0}
+    .bento-head h2{color:#fff}.bento-head p{color:#cbb9ae}.bento-head .kicker{color:#ffb98f}
+    .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;grid-auto-rows:224px}
+    .b-cell{position:relative;background:#241610;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:28px 28px 36px;display:flex;flex-direction:column;overflow:hidden;transition:transform .35s cubic-bezier(.16,1,.3,1),border-color .35s,box-shadow .35s}
+    .b-cell:hover{border-color:rgba(255,255,255,.22);transform:scale(1.015)}
+    .b-cell.b-wide2:hover,.b-cell.b-wide3:hover{transform:scale(.985)}
+    .b-tall{grid-column:span 2;grid-row:span 2}.b-wide2{grid-column:span 2}.b-wide3{grid-column:span 3}
+    .b-viz{flex:1;display:flex;align-items:center;justify-content:center;min-height:80px}
+    .b-cell h3{font-size:25px;font-weight:800;color:#fff;margin-top:18px;display:flex;align-items:center;gap:9px}
+    .b-cell h3 svg{width:23px;height:23px;color:#E7783D}
+    .b-cell p{color:#c2b2a8;font-size:17.5px;margin-top:8px;line-height:1.5}
+    .b-viz{padding-bottom:6px}
+    /* NFC pulse */
+    .nfc-viz{position:relative;display:grid;place-items:center;width:100%;height:100%;color:#E7783D}
+    .nfc-viz .core{width:64px;height:64px;display:grid;place-items:center;z-index:2}
+    .nfc-viz .core svg{width:52px;height:52px}
+    .nfc-viz .ring{position:absolute;width:70px;height:70px;border:2px solid rgba(231,120,61,.55);border-radius:50%;animation:nfcpulse 3s ease-out infinite}
+    .nfc-viz .ring:nth-child(2){animation-delay:.75s}.nfc-viz .ring:nth-child(3){animation-delay:1.5s}.nfc-viz .ring:nth-child(4){animation-delay:2.25s}
+    @keyframes nfcpulse{0%{transform:scale(.5);opacity:.9}100%{transform:scale(3.1);opacity:0}}
+    /* stars */
+    .stars{display:flex;gap:7px}
+    .stars i{font-style:normal;font-size:34px;color:rgba(255,255,255,.14);animation:starfill 2.6s infinite}
+    .stars i:nth-child(2){animation-delay:.18s}.stars i:nth-child(3){animation-delay:.36s}.stars i:nth-child(4){animation-delay:.54s}.stars i:nth-child(5){animation-delay:.72s}
+    @keyframes starfill{0%,8%{color:rgba(255,255,255,.14);transform:scale(1)}18%{color:#FFC24B;transform:scale(1.18)}80%{color:#FFC24B}100%{color:rgba(255,255,255,.14)}}
+    /* coupon stack */
+    .coup-stack{display:flex;flex-direction:column;gap:10px;width:100%;max-width:200px}
+    .coup-pill{display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);animation:coupglow 3.6s infinite}
+    .coup-pill:nth-child(2){animation-delay:1.2s}.coup-pill:nth-child(3){animation-delay:2.4s}
+    .coup-pill .d{width:22px;height:22px;border-radius:6px;background:rgba(231,120,61,.25);display:grid;place-items:center;color:#E7783D;font-weight:800;font-size:12px;flex:0 0 22px}
+    .coup-pill .l{height:8px;border-radius:99px;background:rgba(255,255,255,.14);flex:1}
+    @keyframes coupglow{0%,100%{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.08)}14%,28%{background:rgba(231,120,61,.18);border-color:rgba(231,120,61,.5)}}
+    /* speed */
+    .speed-viz{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+    .speed-viz b{font-size:40px;font-weight:900;color:#fff;letter-spacing:-1px}
+    .speed-viz .bar{width:100%;max-width:150px;height:6px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}
+    .speed-viz .bar i{display:block;height:100%;background:#E7783D;border-radius:99px;animation:speedfill 2.2s cubic-bezier(.16,1,.3,1) infinite}
+    @keyframes speedfill{0%{width:0}55%,100%{width:100%}}
+    /* locks */
+    .locks{display:flex;gap:12px}
+    .locks .lk{width:52px;height:52px;border-radius:13px;background:rgba(255,255,255,.05);display:grid;place-items:center;color:#6b5a50;animation:lockon 2.4s infinite}
+    .locks .lk:nth-child(2){animation-delay:.4s}.locks .lk:nth-child(3){animation-delay:.8s}
+    .locks .lk svg{width:22px;height:22px}
+    @keyframes lockon{0%,100%{background:rgba(255,255,255,.05);color:#6b5a50;transform:scale(1)}20%,55%{background:rgba(231,120,61,.18);color:#fff;transform:scale(1.1)}}
+    /* mobile */
+    .mob-viz{display:flex;align-items:center;gap:18px;color:#fff}
+    .mob-viz .ph{animation:floaty 3s ease-in-out infinite}
+    .mob-viz .ph svg{width:56px;height:56px}
+    .mob-viz .chk{background:rgba(39,116,92,.25);color:#7fe0bd;font-weight:800;font-size:13px;padding:7px 13px;border-radius:99px;white-space:nowrap}
+    @keyframes floaty{0%,100%{transform:translateY(-5px)}50%{transform:translateY(5px)}}
+    @media(max-width:820px){.bento{grid-template-columns:1fr;grid-auto-rows:auto}.b-tall,.b-wide2,.b-wide3{grid-column:1/-1;grid-row:auto}.b-viz{min-height:150px;padding:14px 0}}
+    /* ---- Interactive phone demo (end customers) ---- */
+    .demo-phone .phone-screen{padding:16px}
+    .demo-tabs{display:flex;gap:4px;background:var(--cream);border-radius:12px;padding:4px;margin-bottom:12px}
+    .demo-tabs button{flex:1;border:0;background:transparent;padding:9px 4px;border-radius:9px;font-weight:700;font-size:12.5px;color:var(--muted);cursor:pointer;transition:.25s}
+    .demo-tabs button.on{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(69,37,26,.12)}
+    .demo-views{position:relative;height:292px}
+    .demo-view{position:absolute;inset:0;opacity:0;transform:translateY(10px);transition:opacity .4s ease,transform .4s ease;pointer-events:none;display:flex;flex-direction:column}
+    .demo-view.on{opacity:1;transform:none;pointer-events:auto}
+    .dv-title{text-align:center;font-weight:800;font-size:16px;margin:8px 0 12px}
+    .dv-note{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
+    .dv-stars{text-align:center;font-size:36px;color:#FFC24B;letter-spacing:5px;margin:10px 0}
+    .dv-coupon{background:var(--ink);color:#fff;border-radius:16px;padding:20px;text-align:center;margin:6px 0 14px}
+    .dv-coupon b{display:block;font-size:46px;font-weight:900;color:#FFB98F;line-height:1}
+    .dv-coupon span{font-size:14px;color:#dcccc3}
+    .dv-head{display:flex;justify-content:space-between;font-weight:800;font-size:15px;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:6px}
+    .exp-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14px}
+    .exp-row span:last-child{font-weight:700}
+    .scan-cta{display:flex;align-items:center;gap:18px;justify-content:space-between;margin-top:26px;background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
+    .scan-cta b{display:block;font-size:19px;color:var(--ink)}.scan-cta span{color:var(--muted);font-size:15px}
+    .scan-cta .btn{flex:0 0 auto}
+    @media(max-width:600px){.scan-cta{flex-direction:column;text-align:center}}
+    @media(max-width:860px){.business-grid{grid-template-columns:1fr}}
+    /* ---- global text scale-up (Heebo, significantly larger body) ---- */
+    .nav-links{font-size:18px}
+    .btn{font-size:19px}
+    .eyebrow{font-size:17px}
+    .hero h1{font-size:clamp(56px,7.6vw,96px)}
+    .hero-copy{font-size:27px;line-height:1.55}
+    .micro-proof{font-size:17px}
+    .strip-item{font-size:23px}.strip-item small{font-size:17px}
+    .kicker{font-size:16px}
+    .section-head h2{font-size:clamp(42px,5.6vw,66px)}
+    .section-head p{font-size:26px;line-height:1.5}
+    .step h3{font-size:27px}.step p{font-size:21px}
+    .feature h3{font-size:25px}.feature p{font-size:20px}
+    .value b{font-size:22px}.value span{font-size:19px;line-height:1.5}
+    .business-card strong{font-size:48px}.business-card h3{font-size:27px}.business-card p{font-size:20px}.business-card small{font-size:17px}
+    .business-note strong{font-size:27px}.business-note p{font-size:20px}
+    .faq-btn{font-size:23px}.faq-answer p{font-size:21px}
+    .cta-box h2{font-size:clamp(40px,5.6vw,66px)}.cta-box p{font-size:26px}
+    .lead-form input{font-size:18px}
+    .footer-row{font-size:18px}
+    .brand{font-size:27px}
+    .receipt-line{font-size:16px}.phone-cta{font-size:17px}
+    .b-cell p{font-size:19px}.scan-cta b{font-size:22px}.scan-cta span{font-size:18px}
+    .dv-title{font-size:18px}.exp-row{font-size:16px}.dv-note{font-size:14px}
+    /* ---- Hero logo card: 3D tilt + glare ---- */
+    .logo-card{transform-style:preserve-3d;will-change:transform}
+    .logo-card .glare{position:absolute;inset:0;border-radius:38px;pointer-events:none;opacity:0;
+      mix-blend-mode:soft-light;transition:opacity .35s ease;z-index:3}
+    .logo-card.tilt-on .glare{opacity:1}
+    /* ---- Loyalty / coupons in the Capy app ---- */
+    .app-head{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:14px}
+    .app-head img{width:34px;height:34px;border-radius:50%;object-fit:contain;background:var(--sand)}
+    .app-head b{font-size:16px}.app-head small{color:var(--muted);font-size:12px;display:block}
+    .app-badge{margin-inline-start:auto;background:var(--cream);color:var(--orange-dark);font-weight:800;font-size:12px;padding:5px 10px;border-radius:99px}
+    .coupon{display:flex;align-items:center;gap:12px;padding:11px;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;background:#fff}
+    .coupon .c-ic{width:40px;height:40px;border-radius:12px;background:var(--cream);display:grid;place-items:center;font-size:20px;flex:0 0 40px}
+    .coupon b{display:block;font-size:14px}.coupon span{color:var(--muted);font-size:12px}
+    .coupon .c-tag{margin-inline-start:auto;background:var(--green);color:#fff;font-weight:800;font-size:12px;padding:6px 11px;border-radius:99px;white-space:nowrap}
+    /* ---- Kicker → centered badge above the heading ---- */
+    .section-head{text-align:center;margin-inline:auto}
+    .kicker{display:inline-block;background:var(--cream);color:var(--orange-dark);border:1px solid var(--line);font-weight:800;font-size:14px;letter-spacing:.02em;padding:8px 17px;border-radius:999px;margin-bottom:18px;line-height:1.2}
+    .bento-head .kicker,.business .kicker{background:rgba(255,255,255,.08);color:#ffc79e;border-color:rgba(255,255,255,.18)}
+    /* ---- Mobile menu + responsive tuning ---- */
+    .mobile-toggle{font-size:22px;color:var(--ink);cursor:pointer;line-height:1}
+    .nav-join{display:none}
+    @media(max-width:900px){
+      .mobile-toggle{display:grid !important}
+      header.nav-open .mobile-toggle{background:var(--cream)}
+      header.nav-open .nav-links{display:flex;position:absolute;top:100%;inset-inline:0;flex-direction:column;align-items:stretch;background:var(--paper);border-bottom:1px solid var(--line);padding:14px 20px 18px;gap:2px;box-shadow:0 16px 34px rgba(69,37,26,.12)}
+      header.nav-open .nav-links a{padding:14px 6px;border-bottom:1px solid var(--line);font-size:19px;font-weight:700}
+      header.nav-open .nav-links a:last-child{border-bottom:0}
+      header.nav-open .nav-links .nav-join{display:block;background:var(--orange);color:#fff;text-align:center;border-radius:14px;margin-top:10px;padding:14px}
+      .journey-track{height:560vh}
+    }
+    @media(max-width:600px){
+      nav{gap:12px}
+      .nav-cta{display:none}
+      .journey-track{height:460vh}
+      .b-cell{padding:24px 22px 30px}
+      .b-cell h3{font-size:23px}.b-cell p{font-size:16.5px}
+      .demo-views{height:300px}
+      .scan-cta{align-items:stretch}
+      .value{padding:15px}
+    }
+    /* ---- Loading screen ---- */
+    #loader{position:fixed;inset:0;z-index:9999;background:var(--cream);display:flex;align-items:center;justify-content:center;transition:opacity .55s ease,visibility .55s}
+    #loader.done{opacity:0;visibility:hidden;pointer-events:none}
+    .ld-inner{display:flex;flex-direction:column;align-items:center;gap:28px}
+    .ld-capy{width:min(420px,78vw);height:auto;display:block;border-radius:32px;background:var(--cream)}
+    .ld-bar{width:min(220px,52vw);height:8px;border-radius:99px;background:rgba(69,37,26,.12);overflow:hidden}
+    .ld-bar i{display:block;height:100%;width:0;background:var(--orange);border-radius:99px;animation:ldfill 4.45s linear forwards}
+    @keyframes ldfill{0%{width:0}70%{width:82%}100%{width:100%}}
   </style>
 </head>
 <body>
+<div id="loader"><div class="ld-inner"><video class="ld-capy" autoplay muted playsinline preload="auto" poster="assets/loader-capy.webp" aria-label="אנימציית הפתיחה של Capybala"><source src="assets/loader-capy.mp4" type="video/mp4"></video><div class="ld-bar"><i></i></div></div></div>
 <a class="skip" href="#main">דלג לתוכן</a>
 <header id="header"><nav class="container" aria-label="ניווט ראשי">
-  <a class="brand" href="#top" aria-label="Capybala דף הבית"><span class="brand-mark">◡</span> Capybala</a>
-  <div class="nav-links"><a href="#how">איך זה עובד</a><a href="#features">פיצ׳רים</a><a href="#business">לעסקים</a><a href="#faq">שאלות</a></div>
-  <a class="btn btn-primary" href="#join">הצטרפו לפיילוט</a>
+  <a class="brand" href="#top" aria-label="Capybala דף הבית"><span class="brand-mark"><img src="assets/brand-capy.png" alt=""></span> Capybala</a>
+  <div class="nav-links" id="navLinks"><a href="#journey">המסע</a><a href="#how">איך זה עובד</a><a href="#features">פיצ׳רים</a><a href="#business">לעסקים</a><a href="#faq">שאלות</a><a class="nav-join" href="#join">הצטרפו לפיילוט</a></div>
+  <button class="mobile-toggle" id="menuToggle" aria-label="פתיחת תפריט" aria-expanded="false">☰</button>
+  <a class="btn btn-primary nav-cta" href="#join">הצטרפו לפיילוט</a>
 </nav></header>
 <main id="main">
 <section class="hero" id="top"><div class="container hero-grid">
@@ -54,7 +226,7 @@
     <div class="micro-proof"><span>ללא הורדת אפליקציה</span><span>NFC + גיבוי QR</span><span>מתאים לכל סמארטפון</span></div>
   </div>
   <div class="visual" aria-label="לוגו Capybala והמחשת קבלה דיגיטלית">
-    <div class="logo-card"><img src="assets/capybala-logo.png" alt="קפיברה חייכנית מחזיקה קבלות — הלוגו של Capybala"></div>
+    <div class="logo-card"><img src="assets/capybala-logo.png" alt="קפיברה חייכנית מחזיקה קבלות — הלוגו של Capybala"><div class="glare" aria-hidden="true"></div></div>
     <div class="receipt-float"><b>הקבלה מוכנה ✓</b>עסקה #1842 · עכשיו</div>
     <div class="tap-chip">⌁ הצמידו כאן</div>
   </div>
@@ -62,27 +234,130 @@
 <div class="strip"><div class="container strip-inner">
   <div class="strip-item">פחות נייר<small>חיסכון בגלילים ובפסולת</small></div><div class="strip-item">פחות המתנה<small>הקבלה נפתחת בשנייה</small></div><div class="strip-item">יותר לקוחות חוזרים<small>קופון ומועדון לקוחות</small></div><div class="strip-item">יותר דירוגים<small>CTA ישיר ל-Google</small></div>
 </div></div>
+<section class="journey" id="journey" aria-label="המסע של קבלה דיגיטלית">
+  <div class="journey-track" id="journeyTrack">
+    <div class="journey-stage">
+      <canvas id="journeyCanvas" aria-hidden="true"></canvas>
+      <div class="journey-scrim"></div>
+      <div class="journey-hint">גללו לאט ↓</div>
+      <div class="journey-dots" id="journeyDots"><span></span><span></span><span></span><span></span></div>
+      <div class="journey-caption" data-stage="0"><div class="jc-inner"><div class="k">הבעיה</div><h3>נמאס מהערימה?</h3><p>קבלות הנייר נערמות, מתקמטות ונעלמות — עד שהן הופכות לקבלה דיגיטלית אחת נקייה.</p></div></div>
+      <div class="journey-caption" data-stage="1"><div class="jc-inner"><div class="k">הפתרון</div><h3>טאפ. וזהו.</h3><p>מצמידים את הטלפון ל-Tile ליד הקופה — והקבלה קופצת מיד, עם אישור ירוק.</p></div></div>
+      <div class="journey-caption" data-stage="2"><div class="jc-inner"><div class="k">הערך</div><h3>כל קבלה שווה יותר.</h3><p>הקבלה הופכת לדירוג בגוגל, לקופון ולכרטיס מועדון — בדיוק ברגע הנכון.</p></div></div>
+      <div class="journey-caption" data-stage="3"><div class="jc-inner"><div class="k">מוכנים?</div><h3>קאפי כבר מחכה.</h3><p>הצטרפו לפיילוט הראשון של Capybala.</p><a class="btn btn-primary" href="#join">אני רוצה פיילוט</a></div></div>
+    </div>
+  </div>
+</section>
 <section id="how"><div class="container"><div class="section-head"><div class="kicker">פשוט כמו תשלום ללא מגע</div><h2>שלושה צעדים. אפס נייר.</h2><p>בלי כתובת אימייל, בלי מספר טלפון ובלי להוריד אפליקציה.</p></div>
   <div class="steps"><article class="step"><div class="step-num">1</div><h3>העסקה מסתיימת</h3><p>מערכת הקופה מעבירה את נתוני הקבלה באופן מאובטח ל-Capybala.</p></article><article class="step"><div class="step-num">2</div><h3>מצמידים את הטלפון</h3><p>הלקוח מבצע Tap על משטח ה-NFC הממותג ליד הקופה. QR זמין כגיבוי.</p></article><article class="step"><div class="step-num">3</div><h3>הקבלה נפתחת</h3><p>קבלה דיגיטלית מיידית, עם פעולות המשך לבחירת הלקוח.</p></article></div>
 </div></section>
-<section class="features" id="features"><div class="container"><div class="section-head"><div class="kicker">כל הפיצ׳רים במקום אחד</div><h2>יותר מקבלה דיגיטלית.</h2><p>שכבת מוצר שלמה שמחברת בין הקופה, הלקוח והשיווק שאחרי העסקה.</p></div>
-  <div class="feature-grid">
-    <article class="feature highlight"><div class="feature-icon">⌁</div><div><h3>קבלה מיידית ב-NFC</h3><p>Tap קצר על Tile ייעודי ופתיחה בדפדפן תוך שנייה — ללא אפליקציה.</p></div></article>
-    <article class="feature"><div class="feature-icon">▤</div><div><h3>קבלה דיגיטלית נגישה</h3><p>תצוגה נקייה בנייד, נוחה לשמירה, שיתוף ואיתור גם אחרי הקנייה.</p></div></article>
-    <article class="feature"><div class="feature-icon">★</div><div><h3>דירוג Google</h3><p>קריאה חכמה לפעולה שמובילה את הלקוח המרוצה ישירות לעמוד הדירוג.</p></div></article>
-    <article class="feature"><div class="feature-icon">♙</div><div><h3>מועדון לקוחות</h3><p>הצטרפות אופציונלית ובהסכמה — בדיוק ברגע שבו חוויית הקנייה הושלמה.</p></div></article>
-    <article class="feature"><div class="feature-icon">%</div><div><h3>קופון לקנייה הבאה</h3><p>הופכים את הקבלה למנוע רכישה חוזרת עם הטבה רלוונטית ומדידה.</p></div></article>
-    <article class="feature"><div class="feature-icon">⌁</div><div><h3>QR כגיבוי</h3><p>גם אם NFC כבוי או לא זמין, הלקוח יכול לסרוק ולקבל את אותה חוויה.</p></div></article>
-    <article class="feature"><div class="feature-icon">↯</div><div><h3>Backend מהיר וסקיילבילי</h3><p>ארכיטקטורת Serverless המתוכננת לאלפי עסקאות, latency נמוך ועלות יעילה.</p></div></article>
-    <article class="feature"><div class="feature-icon">◇</div><div><h3>Tile חכם לכל עמדה</h3><p>מזהה ייחודי לכל קופה, מיתוג בהתאמה לעסק ואפשרות עתידית לחיווי LED.</p></div></article>
-    <article class="feature"><div class="feature-icon">✓</div><div><h3>שיוך מאובטח לעסקה</h3><p>Session קצר-חיים ומוגן נועד לוודא שכל לקוח מקבל רק את הקבלה שלו.</p></div></article>
+<section class="bento-sec" id="features"><div class="container"><div class="section-head bento-head"><div class="kicker">כל הפיצ׳רים במקום אחד</div><h2>יותר מקבלה דיגיטלית.</h2><p>שכבת מוצר שלמה שמחברת בין הקופה, הלקוח והשיווק שאחרי העסקה.</p></div>
+  <div class="bento">
+    <article class="b-cell b-tall">
+      <div class="b-viz"><div class="nfc-viz"><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span>
+        <span class="core"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 8a9 9 0 0 1 0 8"/><path d="M10 5.5a15 15 0 0 1 0 13"/><path d="M14 3.5a20 20 0 0 1 0 17"/></svg></span></div></div>
+      <div><h3>קבלה ב-Tap אחד</h3><p>הצמדה קצרה על ה-Tile ופתיחה בדפדפן תוך שנייה — בלי להוריד שום אפליקציה.</p></div>
+    </article>
+    <article class="b-cell b-wide2">
+      <div class="b-viz"><div class="stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div></div>
+      <div><h3>דירוג Google</h3><p>מובילים את הלקוח המרוצה ישר לעמוד הדירוג, בזמן שהחוויה טרייה.</p></div>
+    </article>
+    <article class="b-cell b-tall">
+      <div class="b-viz"><div class="coup-stack">
+        <div class="coup-pill"><span class="d">%</span><span class="l" style="max-width:70%"></span></div>
+        <div class="coup-pill"><span class="d">₪</span><span class="l" style="max-width:90%"></span></div>
+        <div class="coup-pill"><span class="d">★</span><span class="l" style="max-width:55%"></span></div>
+      </div></div>
+      <div><h3>מועדון וקופונים</h3><p>כל קנייה הופכת ללקוח חוזר — קופון והטבה מדידה, ישר לאפליקציית קאפי.</p></div>
+    </article>
+    <article class="b-cell b-wide2">
+      <div class="b-viz"><div class="speed-viz"><b>שנייה 1</b><span class="bar"><i></i></span></div></div>
+      <div><h3>מהירות</h3><p>הקבלה נפתחת מיד. Backend סקיילבילי לאלפי עסקאות ב-latency נמוך.</p></div>
+    </article>
+    <article class="b-cell b-wide3">
+      <div class="b-viz"><div class="locks">
+        <span class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+        <span class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+        <span class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+      </div></div>
+      <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>שיוך מאובטח לעסקה</h3><p>Session קצר-חיים ומוגן שמוודא שכל לקוח מקבל בדיוק את הקבלה שלו — ולא של אף אחד אחר.</p></div>
+    </article>
+    <article class="b-cell b-wide3">
+      <div class="b-viz"><div class="mob-viz"><span class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><line x1="10.5" y1="18.5" x2="13.5" y2="18.5"/></svg></span><span class="chk">✓ בלי התקנה</span></div></div>
+      <div><h3>בכל נייד, בכל עסק</h3><p>עובד בכל סמארטפון; QR משמש כגיבוי כשאין NFC. אפס חיכוך ללקוח.</p></div>
+    </article>
   </div>
 </div></section>
-<section><div class="container marketing-grid">
-  <div class="phone" aria-label="הדגמת מסך קבלה בנייד"><div class="phone-top"></div><div class="phone-screen"><div class="success">✓</div><h3 class="receipt-title">הקבלה שלך מוכנה</h3><div class="receipt-line"><span>קפה הפוך</span><span>16.00 ₪</span></div><div class="receipt-line"><span>כריך</span><span>28.00 ₪</span></div><div class="receipt-total"><span>סה״כ</span><span>44.00 ₪</span></div><a class="phone-cta" href="#join">קבלו 10% לקנייה הבאה</a><a class="phone-link" href="#join">נהניתם? דרגו אותנו ב-Google ★</a></div></div>
-  <div><div class="section-head"><div class="kicker">הרגע שאחרי הקנייה</div><h2>הופכים הוצאה תפעולית לערוץ שיווקי.</h2><p>במקום קבלה שנזרקת לפח, העסק מקבל נקודת מגע דיגיטלית עם ערך מדיד.</p></div><div class="value-list"><div class="value"><div class="value-icon">★</div><div><b>בנו מוניטין מקומי</b><span>עודדו דירוג אמיתי בזמן שבו החוויה עדיין טרייה.</span></div></div><div class="value"><div class="value-icon">↻</div><div><b>החזירו את הלקוח</b><span>קופון ממוקד מזמין רכישה נוספת במקום להיפרד בקופה.</span></div></div><div class="value"><div class="value-icon">◎</div><div><b>מדדו את התוצאה</b><span>עקבו אחרי פתיחת הקבלה ופעולות ההמשך — בכפוף להסכמה ולפרטיות.</span></div></div></div></div>
+<section id="app-demo"><div class="container marketing-grid">
+  <div class="phone demo-phone" aria-label="דמו אינטראקטיבי של אפליקציית קאפי">
+    <div class="phone-top"></div>
+    <div class="phone-screen">
+      <div class="demo-tabs" role="tablist">
+        <button class="on" data-i="0">קבלה</button><button data-i="1">דירוג</button><button data-i="2">קופון</button><button data-i="3">הוצאות</button>
+      </div>
+      <div class="demo-views">
+        <div class="demo-view on" data-i="0">
+          <div class="success">✓</div><h4 class="dv-title">הקבלה שלך מוכנה</h4>
+          <div class="receipt-line"><span>קפה הפוך</span><span>16.00 ₪</span></div>
+          <div class="receipt-line"><span>כריך</span><span>28.00 ₪</span></div>
+          <div class="receipt-total"><span>סה״כ</span><span>44.00 ₪</span></div>
+          <div class="dv-note">נשמרה אוטומטית לארנק שלך 🧾</div>
+        </div>
+        <div class="demo-view" data-i="1">
+          <h4 class="dv-title">איך היה בקפה השכונה?</h4>
+          <div class="dv-stars">★★★★★</div>
+          <a class="phone-cta" href="#join">דרגו ב-Google</a>
+          <div class="dv-note">בקליק אחד, בזמן שהחוויה טרייה</div>
+        </div>
+        <div class="demo-view" data-i="2">
+          <div class="dv-coupon"><b>10%</b><span>הנחה לקנייה הבאה</span></div>
+          <h4 class="dv-title" style="font-size:14px;color:var(--muted);font-weight:600">קופון פעיל · קפה השכונה</h4>
+          <a class="phone-cta" href="#join">שמור למועדון שלי</a>
+        </div>
+        <div class="demo-view" data-i="3">
+          <div class="dv-head"><span>ההוצאות שלי</span><span>יולי</span></div>
+          <div class="exp-row"><span>☕ קפה השכונה</span><span>128 ₪</span></div>
+          <div class="exp-row"><span>🥐 מאפיית רון</span><span>64 ₪</span></div>
+          <div class="exp-row"><span>🛒 סופר גל</span><span>212 ₪</span></div>
+          <div class="receipt-total"><span>סה״כ החודש</span><span>404 ₪</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="section-head"><div class="kicker">ללקוחות קצה</div><h2>כל קנייה שלך —<br>מסודרת מעצמה.</h2><p>הסקשן הזה בשבילכם, הלקוחות. הקבלות נשמרות אוטומטית בנייד, ואתם מקבלים תמונה מלאה של ההוצאות לפי כל בית עסק שביקרתם בו.</p></div>
+    <div class="value-list">
+      <div class="value"><div class="value-icon">🧾</div><div><b>הקבלות נשמרות לבד</b><span>כל קנייה נכנסת לארנק הדיגיטלי — בלי לצלם, בלי לאבד.</span></div></div>
+      <div class="value"><div class="value-icon">📊</div><div><b>ניהול הוצאות לפי בית עסק</b><span>רואים בדיוק כמה הוצאתם בכל מקום, ומה סך ההוצאות החודשי.</span></div></div>
+      <div class="value"><div class="value-icon">★</div><div><b>דירוג וקופונים בקליק</b><span>מדרגים את העסק ושומרים קופונים ומבצעים — הכל במקום אחד.</span></div></div>
+    </div>
+    <div class="scan-cta">
+      <div><b>רוצים להתחיל עכשיו?</b><span>סרקו את הקבלות שכבר יש לכם — והמערכת מתחילה לשאוב את כל הנתונים אוטומטית.</span></div>
+      <a class="btn btn-primary" href="#join">מתחילים לסרוק</a>
+    </div>
+  </div>
 </div></section>
-<section class="business" id="business"><div class="container"><div class="section-head"><div class="kicker">מודל פשוט לעסקים</div><h2>חומרה חד-פעמית. שירות חודשי לעמדה.</h2><p>תמחור הקונספט הראשוני של Capybala, לפני התאמות לפיילוט ולכמויות.</p></div><div class="business-grid"><div class="business-card"><small>Tile NFC לעמדה</small><strong>199 ₪</strong><h3>רכישה חד-פעמית</h3><p>משטח NFC ממותג עם קישור ייחודי לעמדת הקופה.</p></div><div class="business-card"><small>שירות תוכנה לעמדה</small><strong>129 ₪</strong><h3>לחודש</h3><p>קבלות דיגיטליות, פעולות שיווק, תשתית מאובטחת ועדכונים.</p></div><div class="business-card business-note"><div><strong>מחפשים עסק ראשון לפיילוט</strong><p>נבדוק יחד את ה-flow, האינטגרציה, החיסכון והתגובה של הלקוחות.</p></div><a class="btn btn-primary" href="#join">בואו נדבר</a></div></div></div></section>
+<section id="loyalty"><div class="container marketing-grid">
+  <div class="phone" aria-label="אפליקציית קאפי — מועדון וקופונים">
+    <div class="phone-top"></div>
+    <div class="phone-screen">
+      <div class="app-head"><img src="assets/capybala-logo.png" alt=""><div><b>המועדון שלי</b><small>אפליקציית Capybala</small></div><span class="app-badge">חבר מועדון</span></div>
+      <div class="coupon"><div class="c-ic">☕</div><div><b>10% הנחה על כל הקנייה</b><span>קפה השכונה · בתוקף עד 31.8</span></div><span class="c-tag">מימוש</span></div>
+      <div class="coupon"><div class="c-ic">🥐</div><div><b>1+1 על מאפה</b><span>מאפיית רון · לחברי מועדון</span></div><span class="c-tag">מימוש</span></div>
+      <div class="coupon"><div class="c-ic">🎁</div><div><b>₪20 מתנה לקנייה הבאה</b><span>נצבר מהקנייה האחרונה</span></div><span class="c-tag">מימוש</span></div>
+      <a class="phone-cta" href="#join">כל המבצעים שלי</a>
+    </div>
+  </div>
+  <div><div class="section-head"><div class="kicker">מועדון לקוחות וקופונים</div><h2>העסק לא משנה כלום.<br>הלקוח מקבל את הכל.</h2><p>Capybala יושבת מעל הקופה הקיימת — בלי שינוי בתפעול. מה שהעסק מרוויח: לקוחות שחוזרים.</p></div>
+    <div class="value-list">
+      <div class="value"><div class="value-icon">⚙️</div><div><b>אפס שינוי לעסק</b><span>אותה קופה, אותו תהליך עבודה. Capy מתחברת מעל — שום דבר לא משתנה בשטח.</span></div></div>
+      <div class="value"><div class="value-icon">↻</div><div><b>לקוחות חוזרים דרך מועדון לקוחות</b><span>כל קנייה מזמינה את הלקוח למועדון — והמועדון מחזיר אותו לעסק שוב ושוב.</span></div></div>
+      <div class="value"><div class="value-icon">%</div><div><b>קופונים בשליטת הלקוח</b><span>הלקוח בוחר להצטרף ומחליט מתי לממש — הכל שקוף ובידיים שלו.</span></div></div>
+      <div class="value"><div class="value-icon">📱</div><div><b>הכל באפליקציית קאפי</b><span>חברי המועדון רואים את כל המבצעים והקופונים באפליקציה — ומממשים אותם ישירות בבית העסק.</span></div></div>
+    </div>
+  </div>
+</div></section>
+<section class="business" id="business"><div class="container"><div class="section-head"><div class="kicker">מודל פשוט לעסקים</div><h2>חומרה חד-פעמית. שירות חודשי לעמדה.</h2><p>תמחור הקונספט הראשוני של Capybala — עלות ההטמעה וההטעמה לעסק נקבעת בהתאמה, במעמד העסקה.</p></div><div class="business-grid"><div class="business-card"><small>Tile NFC — לכל טייל</small><strong>199 ₪</strong><h3>רכישה חד-פעמית</h3><p>משטח NFC ממותג עם קישור ייחודי לעמדת הקופה.</p></div><div class="business-card"><small>תוכנה ותפעול — לכל טייל</small><strong>129 ₪</strong><h3>לחודש</h3><p>קבלות דיגיטליות, פעולות שיווק, תשתית מאובטחת ועדכונים.</p></div><div class="business-card"><small>הטמעה והטעמה בעסק</small><strong>בהתאמה</strong><h3>נקבע במעמד העסקה</h3><p>חיבור לקופה, הקמה ראשונית והדרכת הצוות — מותאם לגודל ולצרכים.</p></div><div class="business-card business-note"><div><strong>מחפשים עסק ראשון לפיילוט</strong><p>נבדוק יחד את ה-flow, האינטגרציה, החיסכון והתגובה של הלקוחות.</p></div><a class="btn btn-primary" href="#join">בואו נדבר</a></div></div></div></section>
 <section id="faq"><div class="container faq"><div class="section-head"><div class="kicker">שאלות נפוצות</div><h2>כל מה שחשוב לדעת.</h2></div>
   <div class="faq-item"><button class="faq-btn" aria-expanded="false"><span>הלקוח צריך להתקין אפליקציה?</span><span>＋</span></button><div class="faq-answer"><div><p>לא. הקבלה נפתחת ישירות בדפדפן לאחר Tap על ה-NFC, ו-QR משמש כחלופה.</p></div></div></div>
   <div class="faq-item"><button class="faq-btn" aria-expanded="false"><span>האם זה מחליף לחלוטין את המדפסת?</span><span>＋</span></button><div class="faq-answer"><div><p>זו מטרת המוצר, אך ההחלפה בפועל תלויה בדרישות החוק, מערכת הקופה וצרכי העסק. בפיילוט יוגדר גם fallback להדפסה במידת הצורך.</p></div></div></div>
@@ -92,10 +367,38 @@
 </div></section>
 <section class="cta" id="join"><div class="container"><div class="cta-box"><h2>רוצים להיות הראשונים<br>שנפרדים מהנייר?</h2><p>השאירו פרטים להצטרפות לפיילוט הראשוני של Capybala.</p><form class="lead-form" id="leadForm"><input type="email" required aria-label="כתובת אימייל" placeholder="האימייל שלכם"><button class="btn btn-primary" type="submit">צרפו אותי</button></form><div class="form-status" id="formStatus" role="status" aria-live="polite"></div></div></div></section>
 </main>
-<footer><div class="container footer-row"><a class="brand" href="#top"><span class="brand-mark">◡</span> Capybala</a><div>קבלה דיגיטלית חכמה לעסקים וללקוחות.</div><div class="footer-links"><a href="#features">פיצ׳רים</a><a href="#faq">שאלות</a><a href="#join">פיילוט</a></div></div></footer>
+<footer><div class="container footer-row"><a class="brand" href="#top"><span class="brand-mark"><img src="assets/brand-capy.png" alt=""></span> Capybala</a><div>קבלה דיגיטלית חכמה לעסקים וללקוחות.</div><div class="footer-links"><a href="#features">פיצ׳רים</a><a href="#faq">שאלות</a><a href="#join">פיילוט</a></div></div></footer>
 <script>
+  /* ---- Loading screen: play the intro once, then reveal the site ---- */
+  (function(){
+    const l=document.getElementById('loader'); if(!l) return;
+    const video=l.querySelector('video');
+    const t0=Date.now();
+    let pageReady=document.readyState==='complete', videoDone=!video, revealed=false;
+    function reveal(force){
+      if(revealed||(!force&&(!pageReady||!videoDone))) return;
+      revealed=true;
+      setTimeout(()=>l.classList.add('done'),Math.max(0,900-(Date.now()-t0)));
+    }
+    if(!pageReady) addEventListener('load',()=>{pageReady=true;reveal(false);},{once:true});
+    if(video){
+      video.addEventListener('ended',()=>{videoDone=true;reveal(false);},{once:true});
+      video.addEventListener('error',()=>{videoDone=true;reveal(false);},{once:true});
+      const play=video.play(); if(play) play.catch(()=>{videoDone=true;reveal(false);});
+    }
+    setTimeout(()=>reveal(true),6500);
+  })();
+
   const header=document.getElementById('header');
   addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>10),{passive:true});
+  /* ---- Mobile menu ---- */
+  (function(){
+    const t=document.getElementById('menuToggle'), links=document.getElementById('navLinks');
+    if(!t) return;
+    function set(open){ header.classList.toggle('nav-open',open); t.setAttribute('aria-expanded',open); t.textContent=open?'✕':'☰'; }
+    t.addEventListener('click',()=>set(!header.classList.contains('nav-open')));
+    links.addEventListener('click',e=>{ if(e.target.tagName==='A') set(false); });
+  })();
   document.querySelectorAll('.faq-btn').forEach(btn=>btn.addEventListener('click',()=>{
     const open=btn.getAttribute('aria-expanded')==='true';
     document.querySelectorAll('.faq-btn').forEach(b=>b.setAttribute('aria-expanded','false'));
@@ -106,6 +409,157 @@
     document.getElementById('formStatus').textContent='מעולה — הפרטים נקלטו בדמו. חיבור למערכת לידים יתווסף בשלב הבא.';
     e.target.reset();
   });
+
+  /* ---- Interactive phone demo: auto-cycle + tap tabs ---- */
+  (function(){
+    const tabs=[...document.querySelectorAll('.demo-tabs button')];
+    const views=[...document.querySelectorAll('.demo-view')];
+    if(!tabs.length) return;
+    let i=0, timer=null;
+    function show(n){ i=n; tabs.forEach((t,k)=>t.classList.toggle('on',k===n)); views.forEach((v,k)=>v.classList.toggle('on',k===n)); }
+    function start(){ stop(); timer=setInterval(()=>show((i+1)%views.length),2800); }
+    function stop(){ if(timer){clearInterval(timer);timer=null;} }
+    tabs.forEach((t,k)=>t.addEventListener('click',()=>{ show(k); start(); }));
+    start();
+  })();
+
+  /* ---- Hero logo card: 3D tilt + cursor glare (vanilla port of TiltCard) ---- */
+  (function(){
+    const card=document.querySelector('.logo-card'); if(!card) return;
+    const glare=card.querySelector('.glare');
+    const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const canHover=matchMedia('(hover:hover) and (pointer:fine)').matches;
+    if(reduce||!canHover) return;
+    const MAX=12, BASE=-1.5; // deg; BASE keeps the card's playful resting tilt
+    let tx=0,ty=0,rx=0,ry=0,raf=null;
+    function apply(){ card.style.transform='perspective(1000px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) rotate('+BASE+'deg)'; }
+    function loop(){
+      rx+=(tx-rx)*0.18; ry+=(ty-ry)*0.18; apply();
+      if(Math.abs(tx-rx)>0.01||Math.abs(ty-ry)>0.01){raf=requestAnimationFrame(loop);}else{raf=null;}
+    }
+    function ensure(){ if(document.hidden){rx=tx;ry=ty;apply();} else if(!raf){raf=requestAnimationFrame(loop);} }
+    card.addEventListener('mousemove',e=>{
+      const r=card.getBoundingClientRect();
+      const px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
+      ty=(px-0.5)*MAX;            // rotateY follows horizontal
+      tx=(0.5-py)*MAX;            // rotateX follows vertical
+      if(glare) glare.style.background='radial-gradient(circle at '+(px*100)+'% '+(py*100)+'%, rgba(255,255,255,.85), transparent 55%)';
+      card.classList.add('tilt-on'); ensure();
+    });
+    card.addEventListener('mouseleave',()=>{ tx=0; ty=0; card.classList.remove('tilt-on'); ensure(); });
+  })();
+
+  /* ---- Journey: smooth eased frame-by-frame scroll scrubbing ---- */
+  (function(){
+    const N=121, DIRS=['s1','s2','s3','cap'], NS=DIRS.length;
+    const track=document.getElementById('journeyTrack');
+    const canvas=document.getElementById('journeyCanvas');
+    if(!track||!canvas) return;
+    const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const ctx=canvas.getContext('2d');
+    const captions=[...document.querySelectorAll('.journey-caption')];
+    const dots=[...document.querySelectorAll('#journeyDots span')];
+    const frames=DIRS.map(()=>new Array(N).fill(null));
+    const src=(s,i)=>`assets/journey/${DIRS[s]}/f_${String(i+1).padStart(3,'0')}.webp`;
+
+    // Global load queue, weighted around the current global position so the
+    // frames you're about to reach load first — keeps scrubbing gap-free.
+    let q=[], inFlight=0, curStageLoad=0;
+    function buildQueue(startStage){
+      q=[];
+      for(let d=0;d<NS;d++){const s=(startStage+d)%NS;
+        for(let i=0;i<N;i++) if(!frames[s][i]) q.push([s,i]);}
+    }
+    function pump(){
+      while(inFlight<8&&q.length){
+        const [s,i]=q.shift(); if(frames[s][i])continue;
+        const im=new Image(); inFlight++;
+        im.onload=im.onerror=()=>{frames[s][i]=im; inFlight--; needsDraw=true; ensureLoop(); pump();};
+        im.src=src(s,i);
+      }
+    }
+    buildQueue(0); pump();
+
+    let dpr=1;
+    function resize(){
+      dpr=Math.min(devicePixelRatio||1,2);
+      canvas.width=Math.round(canvas.clientWidth*dpr);
+      canvas.height=Math.round(canvas.clientHeight*dpr);
+      needsDraw=true; ensureLoop();
+    }
+    addEventListener('resize',resize,{passive:true});
+
+    function drawCover(im){
+      const cw=canvas.width,ch=canvas.height,iw=im.naturalWidth,ih=im.naturalHeight;
+      if(!iw||!ih)return;
+      const s=Math.max(cw/iw,ch/ih),w=iw*s,h=ih*s;
+      ctx.imageSmoothingQuality='high';
+      ctx.drawImage(im,(cw-w)/2,(ch-h)/2,w,h);
+    }
+    // draw whatever global position `gp` (0..NS) maps to, using nearest loaded frame
+    function drawAt(gp){
+      const stage=Math.min(NS-1,Math.floor(gp));
+      const local=gp-stage;
+      const st=frames[stage];
+      const idx=Math.min(N-1,Math.round(local*(N-1)));
+      let im=st[idx];
+      if(!im){for(let r=1;r<N&&!im;r++){im=st[Math.max(0,idx-r)]||st[Math.min(N-1,idx+r)];}}
+      if(im)drawCover(im);
+    }
+
+    // --- smooth scrubbing: ease displayed position toward scroll target ---
+    let target=0, curr=0, needsDraw=true, running=false, lastStage=-1;
+    function readTarget(){
+      const r=track.getBoundingClientRect();
+      const total=Math.max(1,r.height-innerHeight);
+      const p=Math.min(1,Math.max(0,-r.top/total));
+      target=p*NS; // 0..NS
+    }
+    function ui(stage){
+      if(stage===lastStage)return; lastStage=stage;
+      captions.forEach((c,i)=>c.classList.toggle('on',i===stage));
+      dots.forEach((d,i)=>d.classList.toggle('on',i===stage));
+      const ls=Math.min(NS-1,Math.floor(stage));
+      if(ls!==curStageLoad){curStageLoad=ls;buildQueue(ls);pump();}
+    }
+    function loop(){
+      const diff=target-curr;
+      // critically-damped ease — glides, never sticks mid-scroll
+      curr+=diff*0.14;
+      if(Math.abs(diff)<0.0006){curr=target;}
+      const gp=Math.min(NS-0.0001,curr);
+      ui(Math.min(NS-1,Math.floor(gp)));
+      drawAt(gp);
+      needsDraw=false;
+      if(Math.abs(target-curr)>0.0006){requestAnimationFrame(loop);}
+      else{running=false;}
+    }
+    function ensureLoop(){ if(!running){running=true;requestAnimationFrame(loop);} }
+    function onScroll(){
+      readTarget();
+      if(document.hidden){ // rAF is paused in background — snap+draw synchronously
+        curr=target; ui(Math.min(NS-1,Math.floor(Math.min(NS-0.0001,curr)))); drawAt(Math.min(NS-0.0001,curr));
+      }else ensureLoop();
+    }
+
+    if(reduced){
+      captions.forEach(c=>c.classList.add('on'));
+      const im=new Image(); im.onload=()=>{resize();drawCover(im);}; im.src=src(0,Math.floor(N/2));
+    }else{
+      addEventListener('scroll',onScroll,{passive:true});
+      readTarget(); curr=target; resize();
+    }
+    // deep-link: #j-35 -> 35% of the journey (QA helper)
+    function gotoHash(){
+      const m=location.hash.match(/^#j-(\d{1,3})$/); if(!m)return;
+      const r=track.getBoundingClientRect(),tp=r.top+scrollY;
+      scrollTo(0,tp+(track.offsetHeight-innerHeight)*Math.min(100,+m[1])/100);
+      readTarget(); ensureLoop();
+    }
+    addEventListener('load',()=>{resize();gotoHash();});
+    addEventListener('hashchange',gotoHash);
+    setTimeout(()=>{resize();gotoHash();},400);
+  })();
 </script>
 </body>
 </html>
