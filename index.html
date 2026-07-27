@@ -20,7 +20,7 @@
       --shadow:0 0 0 1px rgba(69,37,26,.035),0 8px 24px rgba(69,37,26,.08),0 22px 50px rgba(69,37,26,.08);
       --radius:26px;--max:1180px;
     }
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Heebo",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}a{color:inherit;text-decoration:none}button,input{font:inherit}img{max-width:100%;display:block}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Heebo",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}body.is-loading{overflow:hidden}a{color:inherit;text-decoration:none}button,input{font:inherit}img{max-width:100%;display:block}
     .container{width:min(var(--max),calc(100% - 40px));margin-inline:auto}.skip{position:absolute;top:-60px;right:20px;background:var(--ink);color:#fff;padding:10px 16px;z-index:100}.skip:focus{top:10px}
     header{position:relative;z-index:20;background:rgba(255,253,249,.88);border-bottom:1px solid transparent;transition:.25s}header.scrolled{border-color:var(--line);box-shadow:0 8px 30px rgba(69,37,26,.05)}nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:25px;letter-spacing:-1px}.brand-mark{width:40px;height:40px;border-radius:50%;background:var(--sand);overflow:hidden;flex:0 0 40px}.brand-mark img{width:100%;height:100%;object-fit:cover;display:block}.nav-links{display:flex;align-items:center;gap:28px;font-weight:600;font-size:15px}.nav-links a:hover{color:var(--orange-dark)}
     .btn{min-height:48px;padding:0 22px;border:0;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible{outline:3px solid rgba(231,120,61,.35);outline-offset:3px}.btn-primary{background:var(--orange);color:#fff;box-shadow:0 10px 24px rgba(231,120,61,.26)}.btn-primary:hover{background:var(--orange-dark)}.btn-secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
@@ -207,7 +207,7 @@
     @keyframes ldfill{0%{width:0}70%{width:82%}100%{width:100%}}
   </style>
 </head>
-<body>
+<body class="is-loading">
 <div id="loader"><div class="ld-inner"><video class="ld-capy" autoplay muted playsinline preload="auto" poster="assets/loader-capy.webp" aria-label="אנימציית הפתיחה של Capybala"><source src="assets/loader-capy.mp4" type="video/mp4"></video><div class="ld-bar"><i></i></div></div></div>
 <a class="skip" href="#main">דלג לתוכן</a>
 <header id="header"><nav class="container" aria-label="ניווט ראשי">
@@ -373,20 +373,20 @@
   (function(){
     const l=document.getElementById('loader'); if(!l) return;
     const video=l.querySelector('video');
-    const t0=Date.now();
-    let pageReady=document.readyState==='complete', videoDone=!video, revealed=false;
-    function reveal(force){
-      if(revealed||(!force&&(!pageReady||!videoDone))) return;
+    let revealed=false;
+    function reveal(){
+      if(revealed) return;
       revealed=true;
-      setTimeout(()=>l.classList.add('done'),Math.max(0,900-(Date.now()-t0)));
+      l.classList.add('done');
+      document.body.classList.remove('is-loading');
     }
-    if(!pageReady) addEventListener('load',()=>{pageReady=true;reveal(false);},{once:true});
     if(video){
-      video.addEventListener('ended',()=>{videoDone=true;reveal(false);},{once:true});
-      video.addEventListener('error',()=>{videoDone=true;reveal(false);},{once:true});
-      const play=video.play(); if(play) play.catch(()=>{videoDone=true;reveal(false);});
-    }
-    setTimeout(()=>reveal(true),6500);
+      video.addEventListener('ended',reveal,{once:true});
+      video.addEventListener('error',reveal,{once:true});
+      const play=video.play(); if(play) play.catch(reveal);
+      if(video.ended) reveal();
+    } else reveal();
+    setTimeout(reveal,6500);
   })();
 
   const header=document.getElementById('header');
